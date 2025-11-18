@@ -1,0 +1,198 @@
+@import url(reset.css);
+@import url(fonts.css);
+
+body {
+  font-family: 'LatoRegular', serif;
+  font-size: 14px;
+}
+.title {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  background-color: rgb(133, 14, 230);
+  color: #fff;
+}
+
+.rools {
+  margin-bottom: 30px;
+}
+
+.rools .subtitle {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: rgb(133, 14, 230);
+  background-color: rgb(202, 197, 207);
+}
+
+.block1,
+.block2,
+.block3,
+.block4,
+.block5,
+.block6 {
+  background-color: #77608d;
+}
+
+.inline1,
+.inline2,
+.inline3,
+.inline4,
+.inline5,
+.inline6 {
+  background-color: #7a956b;
+}
+
+.inline-block1,
+.inline-block2,
+.inline-block3,
+.inline-block4,
+.inline-block5,
+.inline-block6 {
+  background-color: #794f45;
+}
+
+.block1 {
+  padding: 15px;
+  border-top: 5px solid rgb(71, 155, 71);
+  border-right: 15px dashed rgb(71, 155, 71);
+  border-bottom: 20px dotted rgb(71, 155, 71);
+  border-left: 35px double rgb(71, 155, 71);
+}
+
+.inline1 {
+  border-top: 5px solid rgb(223, 13, 216);
+  border-right: 15px dashed rgb(223, 13, 216);
+  border-bottom: 20px dotted rgb(223, 13, 216);
+  border-left: 35px double rgb(223, 13, 216);
+}
+
+.inline-block1 {
+  border-top: 5px solid rgb(228, 225, 22);
+  border-right: 15px dashed rgb(228, 225, 22);
+  border-bottom: 20px dotted rgb(228, 225, 22);
+  border-left: 35px double rgb(228, 225, 22);
+}
+
+.block2 {
+  outline: 10px solid red;
+}
+
+.inline2 {
+  outline: 10px solid rgb(0, 255, 26);
+}
+
+.inline-block2 {
+  outline: 10px solid rgb(98, 0, 255);
+}
+
+.block3 {
+  border-radius: 10px 40px 10px 40px;
+  border: 5px solid green;
+}
+
+.inline3 {
+  border-radius: 10px 40px 10px 40px;
+}
+
+.inline-block3 {
+  border-radius: 50%;
+}
+
+.block4 {
+  padding: 15px;
+  box-shadow: inset 5px 5px 35px 10px rgb(187, 114, 160);
+}
+
+.inline4 {
+  box-shadow: inset 3px 3px 3px 3px rgb(187, 114, 160);
+}
+
+.inline-block4 {
+  box-shadow: inset 5px 5px 35px 10px rgb(187, 114, 160);
+}
+
+.block5 {
+  opacity: 0.5;
+}
+
+.inline5 {
+  visibility: hidden;
+}
+
+.inline-block5 {
+  display: none;
+}
+
+.example {
+  padding: 114px 0;
+  margin-bottom: 82px;
+
+  background-color: rgb(160, 227, 205);
+  background-image: url('../img/banner.jpg');
+  background-size: cover;
+}
+.main-box {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+.content {
+  width: 518px;
+
+  font-size: 16px;
+  color: #2f302c;
+  text-align: left;
+  margin: 0 0px 82px auto;
+}
+.sub-title {
+  margin-bottom: 20px;
+  font-family: 'LatoBold';
+  font-size: 20px;
+  font-weight: 700;
+}
+.main-title {
+  color: #2f302c;
+  font-family: Montserrat;
+  font-size: 96px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 100px;
+}
+hr {
+  border: 1px solid #2f302c;
+  width: calc(308px * 100% / 660px);
+  margin: 0 0 36px 10px;
+}
+
+.text-about {
+  color: #7e7f7c;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.example2 {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+.items {
+  padding-left: 24px;
+}
+.item {
+  padding-left: 45px;
+  margin-bottom: 15px;
+
+  min-height: 32px;
+
+  color: #252b42;
+  font-family: Montserrat;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+}
+
+.icon-green {
+  background: url(../img/check_green.svg) 0 0 no-repeat;
+}
+.icon-gray {
+  background: url(../img/check_gray.svg) 0 0 no-repeat;
+}
