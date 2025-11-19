@@ -171,10 +171,12 @@ hr {
 }
 
 .example2 {
-  max-width: 1320px;
-  margin: 0 auto;
+  padding: 20px 0;
+  margin-bottom: 20px;
 }
 .items {
+  max-width: 1320px;
+  margin: 0 auto;
   padding-left: 24px;
 }
 .item {
@@ -190,10 +192,6 @@ hr {
   letter-spacing: 0.2px;
 }
 
-.example2 {
-  padding: 20px 0;
-  margin-bottom: 40px;
-}
 .icon-green {
   background: url(../img/check_green.svg) 0 0 no-repeat;
 }
