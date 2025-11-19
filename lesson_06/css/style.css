@@ -190,6 +190,10 @@ hr {
   letter-spacing: 0.2px;
 }
 
+.example2 {
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
 .icon-green {
   background: url(../img/check_green.svg) 0 0 no-repeat;
 }
